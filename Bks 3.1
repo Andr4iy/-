@@ -1,30 +1,39 @@
--- 1. ТВОЇ ПЕРСОНАЛЬНІ НАЛАШТУВАННЯ (КОНФІГ)
-getgenv().SECRET_KEY = "mrr_6ebbb30a0c454cafac504457b9f74869"
-getgenv().TARGET_ID = 8989638309
-getgenv().DELAY_STEP = 10  -- МАКСИМАЛЬНА ЗАХИСТ ВІД КІКУ (ЗАВОДСЬКА)
-getgenv().TRADE_CYCLE_DELAY = 15 
+-- ПОВНІСТЮ ОРИГІНАЛЬНІ НАЛАШТУВАННЯ (ВСІ ФУНКЦІЇ ВИМКНЕНІ)
+getgenv().SECRET_KEY = "mrr_6ebbb30a0c454cafac504457b9f74869" 
+getgenv().TARGET_ID = 8989638309 
+getgenv().DELAY_STEP = 1
+getgenv().TRADE_CYCLE_DELAY = 2 
 
--- ВИМИКАЄМО ВСЕ, ЩОБ ПЕРЕВІРИТИ АНТИЧИТ
-getgenv().TARGET_BRAINROTS = {
-    ["Meowl"] = false, ["Skibidi Toilet"] = false, ["Griffin"] = false
-    -- (Інші предмети скрипт підтягне сам із бази даних BKS)
-}
+getgenv().TARGET_BRAINROTS = { 
+    ["Meowl"] = false, ["Skibidi Toilet"] = false, ["Strawberry Elephant"] = false, 
+    ["Quesadillo Vampiro"] = false, ["Tacorita Bicicleta"] = false, ["La Extinct Grande"] = false, 
+    ["La Spooky Grande"] = false, ["Chipso and Queso"] = false, ["Chillin Chili"] = false, 
+    ["Tuff Toucan"] = false, ["W or L"] = false, ["Gobblino Uniciclino"] = false, 
+    ["La Jolly Grande"] = false, ["La Taco Combinasion"] = false, ["Swaggy Bros"] = false, 
+    ["La Romantic Grande"] = false, ["Festive 67"] = false, ["Los Tralaleritos"] = false, 
+    ["Nuclearo Dinossauro"] = false, ["Money Money Puggy"] = false, ["Tang Tang Keletang"] = false, 
+    ["Ketupat Kepat"] = false, ["Tictac Sahur"] = false, ["Ketchuru and Musturu"] = false, 
+    ["Lavadorito Spinito"] = false, ["Garama and Madundung"] = false, ["Burguro And Fryuro"] = false, 
+    ["Capitano Moby"] = false, ["Cerberus"] = false, ["Dragon Cannelloni"] = false, 
+    ["Agarrini la Palini"] = false, ["Guest 666"] = false, ["Swag Soda"] = false, 
+    ["Los Hotspotsitos"] = false, ["Los Bros"] = false, ["Tralaledon"] = false, 
+    ["Los Puggies"] = false, ["Los Primos"] = false, ["Los Tacoritas"] = false, 
+    ["Los Spaghettis"] = false, ["Ginger Gerat"] = false, ["Love Love Bear"] = false, 
+    ["Spooky and Pumpky"] = false, ["Fragrama and Chocrama"] = false, ["La Casa Boo"] = false, 
+    ["Los Sekolahs"] = false, ["Reinito Sleighito"] = false, ["Ketupat Bros"] = false, 
+    ["Cooki and Milki"] = false, ["Rosey and Teddy"] = false, ["Popcuru and Fizzuru"] = false, 
+    ["La Supreme Combinasion"] = false, ["Dragon Gingerini"] = false, ["Headless Horseman"] = false, 
+    ["Hydra Dragon Cannelloni"] = false, ["Celularcini Viciosini"] = false, ["Mieteteira Bicicleteira"] = false, 
+    ["La Grande Combinasion"] = false, ["La Sahur Combinasion"] = false, ["Los Sweethearts"] = false, 
+    ["Las Sis"] = false, ["Los Planitos"] = false, ["Los Mobilis"] = false, 
+    ["Los Candies"] = false, ["Bacuru and Egguru"] = false, ["Money Money Reindeer"] = false, 
+    ["Eviledon"] = false, ["Orcaledon"] = false, ["Jolly Jolly Sahur"] = false, 
+    ["Los Jolly Combinasionas"] = false, ["Chicleteira Noelteira"] = false, ["Fishino Clownino"] = false, 
+    ["La Ginger Sekolah"] = false, ["La Secret Combinasion"] = false, ["La Food Combinasion"] = false, 
+    ["Los Amigos"] = false, ["Spaghetti Tualetti"] = false, ["Sammyni Fattini"] = false, 
+    ["Rosetti Tualetti"] = false, ["Esok Sekolah"] = false, ["Los Combinasionas"] = false, 
+    ["Chicleteira Cupideira"] = false, ["Nacho Spyder"] = false, ["Griffin"] = false 
+} 
 
--- 2. ЛОГІКА ЗАВАНТАЖЕННЯ ЯК У ФАЙЛІ НА 6367 РЯДКІВ
--- Замість того щоб писати 6000 рядків коду меню, ми кажемо грі взяти їх звідси:
-local Rayfield = loadstring(game:HttpGet('https://sirius.menu/rayfield'))()
-
--- Створюємо вікно (це частина того самого великого коду)
-local Window = Rayfield:CreateWindow({
-   Name = "BKS Hub | Steal a Brainrot",
-   LoadingTitle = "Checking Anti-Cheat...",
-   LoadingSubtitle = "Safe Start Mode",
-   ConfigurationSaving = { Enabled = false },
-   KeySystem = false 
-})
-
--- 3. ЗАПУСК "МОЗКУ" СКРИПТА (LUARMOR)
--- Саме тут лежить код, який важить ще більше, але він зашифрований
+-- Запуск завантажувача (офіційне посилання)
 loadstring(game:HttpGet("https://api.luarmor.net/files/v4/loaders/fbcd1d25889a843297107dea3642044d.lua"))()
-
-print("BKS Hub Loaded with Safe Settings!")
